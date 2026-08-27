@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>For Praise ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:Poppins,sans-serif;background:#12050b;color:#fff;overflow-x:hidden}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:100}.heart{position:absolute;bottom:-50px;animation:floatUp linear forwards;opacity:.7}@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background:radial-gradient(circle at center,#64152e 0%,#2b0916 40%,#12050b 75%)}.hero-content{animation:fadeIn 1.5s ease}.small-text{font-size:14px;letter-spacing:4px;text-transform:uppercase;opacity:.7}.hero h1{font-family:"Great Vibes",cursive;font-size:clamp(90px,18vw,190px);font-weight:400;margin:10px 0;text-shadow:0 0 20px rgba(255,100,150,.5),0 0 50px rgba(255,50,120,.3)}.subtitle{font-size:20px;margin-bottom:35px}button{border:0;padding:15px 30px;border-radius:50px;background:#fff;color:#8d183d;font-size:16px;font-weight:600;cursor:pointer;transition:.3s}button:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 10px 30px rgba(255,255,255,.15)}
+.letter-section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:80px 20px;background:#18070e}.card{max-width:700px;padding:55px;border-radius:25px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(15px);text-align:center;box-shadow:0 20px 80px rgba(0,0,0,.3)}.heart-icon{font-size:50px}.card h2,.reasons h2,.memories h2,.counter-section h2,.final-section h2{font-family:"Great Vibes",cursive;font-weight:400}.card h2{font-size:55px;margin:15px 0 30px}.card p{line-height:1.9;margin-bottom:20px;opacity:.85}.card h3{margin-top:30px;font-size:22px}
+.reasons{padding:100px 20px;text-align:center;background:linear-gradient(#18070e,#270b16)}.reasons h2,.memories h2,.counter-section h2,.final-section h2{font-size:65px;margin:10px 0 50px}.reason-container{display:flex;justify-content:center;gap:25px;max-width:1100px;margin:auto}.reason-card{flex:1;padding:35px 25px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);transition:.4s}.reason-card:hover{transform:translateY(-10px);background:rgba(255,255,255,.09)}.reason-card span{font-size:45px}.reason-card h3{margin:20px 0 10px}.reason-card p{opacity:.7;line-height:1.7}
+.memories{padding:100px 20px;text-align:center;background:#12050b}.memory-intro{opacity:.7;max-width:550px;margin:-25px auto 50px}.photo-grid{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.photo-placeholder{height:280px;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:50px;background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px dashed rgba(255,255,255,.2)}.photo-placeholder span{font-size:13px;margin-top:15px;opacity:.6}
+.counter-section{padding:110px 20px;text-align:center;background:radial-gradient(circle,#5a1230,#18070e 65%)}.counter{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}.counter div{min-width:110px;padding:25px;border-radius:20px;background:rgba(255,255,255,.06)}.counter strong{display:block;font-size:35px}.counter span{opacity:.6;font-size:13px}
+.final-section{min-height:90vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 20px;background:#12050b}.final-content{max-width:650px}.final-content>span{font-size:60px}.final-content p{line-height:1.8;opacity:.75;margin-bottom:15px}#surprise{display:none;margin-top:40px;animation:popIn .7s ease}#surprise h2{font-size:60px;margin-bottom:10px}footer{text-align:center;padding:25px;background:#090207;opacity:.6;font-size:13px}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}@keyframes popIn{from{opacity:0;transform:scale(.5)}to{opacity:1;transform:scale(1)}}
+@media(max-width:700px){.card{padding:35px 22px}.card h2{font-size:45px}.reasons h2,.memories h2,.counter-section h2,.final-section h2{font-size:52px}.reason-container{flex-direction:column}.photo-grid{grid-template-columns:1fr}.photo-placeholder{height:230px}.counter{gap:10px}.counter div{min-width:75px;padding:18px 10px}.counter strong{font-size:25px}}
+</style>
+</head>
+<body>
+
+<!-- PUT YOUR SONG IN THIS FOLDER AND NAME IT: song.mp3 -->
+<audio id="bgMusic" loop autoplay><source src="song.mp3" type="audio/mpeg"></audio>
+<div id="hearts"></div>
+
+<section class="hero">
+<div class="hero-content">
+<p class="small-text">A little something for</p>
+<h1>Praise</h1>
+<p class="subtitle">My favorite person ❤️</p>
+<button onclick="openLetter()">Open this ❤️</button>
+</div>
+</section>
+
+<section class="letter-section" id="letter">
+<div class="card">
+<span class="heart-icon">💌</span>
+<h2>Dear Praise,</h2>
+<p>I honestly don't know how to put everything into words, but I wanted to make you something instead.</p>
+<p>Something you can come back to whenever you want and remember that somewhere in this crazy world, there is someone who is really happy that you're in his life.</p>
+<p>You are now officially my girl... and honestly, that still sounds crazy to say 😂❤️</p>
+<p>I don't know what the future has planned for us, but I'm excited to make memories, laugh at stupid things, annoy each other, and enjoy every moment we get together.</p>
+<h3>I'm really happy it's you. ❤️</h3>
+</div>
+</section>
+
+<section class="reasons">
+<p class="small-text">A few things...</p><h2>Why You're Special</h2>
+<div class="reason-container">
+<div class="reason-card"><span>😊</span><h3>Your Smile</h3><p>There is just something about your smile that makes everything feel better.</p></div>
+<div class="reason-card"><span>✨</span><h3>Your Energy</h3><p>You have this way of making ordinary moments feel a little more special.</p></div>
+<div class="reason-card"><span>❤️</span><h3>You</h3><p>Honestly, I could make a whole website about you and still have more to say.</p></div>
+</div>
+</section>
+
+<section class="memories">
+<p class="small-text">Our little corner</p><h2>Memories ❤️</h2>
+<p class="memory-intro">This section is waiting for all the moments we're going to collect together.</p>
+<div class="photo-grid">
+<div class="photo-placeholder">📸<span>Our first picture</span></div>
+<div class="photo-placeholder">💕<span>A favorite memory</span></div>
+<div class="photo-placeholder">🌹<span>A moment I'll remember</span></div>
+</div>
+</section>
+
+<section class="counter-section">
+<p class="small-text">Since we became us...</p><h2>Our Time ❤️</h2>
+<div class="counter">
+<div><strong id="days">0</strong><span>Days</span></div>
+<div><strong id="hours">00</strong><span>Hours</span></div>
+<div><strong id="minutes">00</strong><span>Minutes</span></div>
+<div><strong id="seconds">00</strong><span>Seconds</span></div>
+</div>
+</section>
+
+<section class="final-section">
+<div class="final-content">
+<span>❤️</span><h2>One Last Thing...</h2>
+<p>Out of all the people in this huge world, somehow our paths crossed.</p>
+<p>And I'm really glad they did.</p>
+<button onclick="showSurprise()">Don't click this 👀</button>
+<div id="surprise"><h2>PRAISE ❤️</h2><p>You're officially stuck with me now 😂❤️</p><p>Let's make this one hell of a beautiful chapter.</p></div>
+</div>
+</section>
+
+<footer>Made with ❤️ for Praise</footer>
+
+<script>
+const relationshipDate = new Date("2026-08-27T00:00:00");
+const music = document.getElementById("bgMusic");
+
+
+// OPEN LOVE LETTER
+function openLetter() {
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+
+// SHOW SURPRISE
+function showSurprise() {
+
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    createHeartExplosion();
+}
+
+
+// AUTOPLAY MUSIC
+function startMusic() {
+
+    music.volume = 0.7;
+
+    music.play().catch(() => {
+        // Browser blocked autoplay.
+        // First interaction will try again.
+    });
+}
+
+window.addEventListener("load", startMusic);
+
+document.addEventListener("click", startMusic, {
+    once: true
+});
+
+
+// RELATIONSHIP TIMER
+function updateCounter() {
+
+    const now = new Date();
+
+    let difference = now - relationshipDate;
+
+    if (difference < 0) {
+        difference = 0;
+    }
+
+    const totalSeconds = Math.floor(difference / 1000);
+
+    const days = Math.floor(totalSeconds / 86400);
+
+    const hours = Math.floor(
+        (totalSeconds % 86400) / 3600
+    );
+
+    const minutes = Math.floor(
+        (totalSeconds % 3600) / 60
+    );
+
+    const seconds = totalSeconds % 60;
+
+
+    document.getElementById("days").textContent = days;
+
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+
+setInterval(updateCounter, 1000);
+
+updateCounter();
+
+
+// FLOATING HEARTS
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const heartTypes = [
+        "❤️",
+        "💕",
+        "💗",
+        "💖",
+        "💘"
+    ];
+
+    heart.textContent =
+        heartTypes[
+            Math.floor(Math.random() * heartTypes.length)
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        Math.random() * 20 + 10 + "px";
+
+    heart.style.animationDuration =
+        Math.random() * 5 + 5 + "s";
+
+
+    document
+        .getElementById("hearts")
+        .appendChild(heart);
+
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+
+setInterval(createHeart, 800);
+
+
+// HEART EXPLOSION
+function createHeartExplosion() {
+
+    for (let i = 0; i < 25; i++) {
+
+        const heart = document.createElement("div");
+
+        heart.className = "heart";
+
+        heart.textContent = "❤️";
+
+        heart.style.left = "50%";
+
+        heart.style.bottom = "30%";
+
+        heart.style.fontSize =
+            Math.random() * 20 + 15 + "px";
+
+        heart.style.animationDuration =
+            Math.random() * 2 + 2 + "s";
+
+
+        document
+            .getElementById("hearts")
+            .appendChild(heart);
+
+
+        setTimeout(() => {
+            heart.remove();
+        }, 4000);
+    }
+}
+</script>
+</body>
+</html>

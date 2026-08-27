@@ -1,0 +1,9 @@
+MUSIC SETUP
+
+1. Put your MP3 file in this same folder as index.html.
+2. Rename the MP3 file to: song.mp3
+3. Open index.html.
+
+The website now has NO music button. It automatically attempts to play the song.
+Chrome/Edge can block websites from autoplaying audio with sound. If that happens,
+the first tap/click anywhere on the page automatically starts the song.
